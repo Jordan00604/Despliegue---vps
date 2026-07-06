@@ -1,24 +1,12 @@
 # Proyecto desplegado
 
-Trabajo en clases
+Trabajo en clases - Despliegue con VPS
 
-## Integrantes
-
-- Daniel Gualan
-- Jonnathan Guaman
-- Santiago Marquez
+## Integrante
+Jordy Guaicha
 
 ---
 
-## URL
-
+## Despliegue con VPS -> Contabo =.como 
+ 
 http://62.171.188.84:4006
-
-## Credenciales
-
-- Usuario: admin@herramientas.com
-- Contraseña: admin123
-
-## Repositorio
-
-https://github.com/Jordan00604/Despliegue---vps
